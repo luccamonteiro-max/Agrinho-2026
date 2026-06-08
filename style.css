@@ -1,0 +1,130 @@
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to right, #a8e063, #56ab2f);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #222;
+}
+
+.container {
+    text-align: center;
+    max-width: 600px;
+    background: rgba(255,255,255,0.9);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+h1 {
+    margin-bottom: 5px;
+}
+
+h2 {
+    margin-top: 0;
+    font-weight: 400;
+    color: #2e7d32;
+}
+
+.controls {
+    margin: 15px 0;
+}
+
+.controls select, .controls button {
+    padding: 8px 12px;
+    margin-left: 5px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.controls button {
+    background-color: #2e7d32;
+    color: white;
+    font-weight: bold;
+}
+
+.controls button:hover {
+    background-color: #1b5e20;
+}
+
+.status p {
+    margin: 5px;
+    font-weight: bold;
+}
+
+#puzzle {
+    margin: 20px auto;
+    display: grid;
+    gap: 5px;
+    justify-content: center;
+}
+
+.tile {
+    background-image: url('https://picsum.photos/400');
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.tile:hover {
+    transform: scale(1.05);
+}
+
+.empty {
+    background: rgba(255,255,255,0.3);
+    cursor: default;
+}
+
+#info {
+    background: rgba(255,255,255,0.95);
+    padding: 10px 15px;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: inset 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#victoryScreen {
+    position: fixed;
+    top:0; left:0; right:0; bottom:0;
+    background: rgba(0,0,0,0.7);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.victoryContent {
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.victoryContent h2 {
+    color: #2e7d32;
+}
+
+.victoryContent button {
+    background-color: #2e7d32;
+    color: white;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.victoryContent button:hover {
+    background-color: #1b5e20;
+}

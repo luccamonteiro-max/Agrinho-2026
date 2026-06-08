@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Agrinho 2026 - Puzzle Sustentável</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>🌱 Agrinho 2026</h1>
+    <h2>Agro forte, futuro sustentável</h2>
+
+    <div class="controls">
+        <label>Dificuldade:</label>
+        <select id="difficulty">
+            <option value="3">Fácil (3x3)</option>
+            <option value="4">Médio (4x4)</option>
+        </select>
+        <button id="startBtn">Novo Jogo</button>
+    </div>
+
+    <div class="status">
+        <p>⏱️ Tempo: <span id="time">0</span>s</p>
+        <p>🎯 Movimentos: <span id="moves">0</span></p>
+    </div>
+
+    <div id="puzzle"></div>
+
+    <div id="info">
+        <h3>🌾 Educação Agrícola</h3>
+        <p id="infoText">Clique em "Novo Jogo" para começar!</p>
+    </div>
+</div>
+
+<div id="victoryScreen">
+    <div class="victoryContent">
+        <h2>🎉 Parabéns!</h2>
+        <p>Você completou o puzzle sustentável!</p>
+        <p id="finalStats"></p>
+        <button id="playAgainBtn">Jogar Novamente</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
